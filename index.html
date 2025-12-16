@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>HNA Cooking</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Khung tổng 15% - 70% - 15% -->
+    <div class="container">
+
+        <!-- Cột trái -->
+        <aside class="left">
+            <div class="ad-box">
+			<h3 class="bold-navy">HNA Book Store</h3>
+			<p class="blue-text">Sách mới mỗi ngày – từ nấu ăn, kỹ năng sống đến tiểu thuyết.</p>
+			<p class="blue-text"><strong>Giảm 20%</strong> cho đơn đầu tiên!</p>
+			<img src="pic/book1.jpg" alt="Bookstore" style="width:100%; border-radius:8px; margin-top:10px;">
+			<img src="pic/book3.webp" alt="Bookstore" style="width:100%; border-radius:8px; margin-top:10px;">
+			</div>
+
+        </aside>
+
+        <!-- Cột giữa -->
+        <main class="center">
+
+            <!-- Logo -->
+            <header>
+                <img src="pic/hna.png" alt="Logo HNA" class="logo">
+            </header>
+
+            <!-- MENU -->
+            <nav class="menu">
+                <a href="index.html">Trang chủ</a>
+                <a href="sub1/index.html">Món chính</a>
+                <a href="sub2/index.html">Món tráng miệng</a>
+                <a href="sub3/index.html">Liên hệ</a>
+            </nav>
+
+            <!-- Nội dung chính -->
+            <section class="content">
+                <h2 class="bold-navy">Chào mừng đến với HNA Cooking!</h2>
+                <p>Trang web chia sẻ các công thức nấu ăn ngon – đơn giản – dễ làm.</p>
+            </section>
+			<div class="recipe-container">
+
+		<div class="recipe-card">
+			<img src="pic/gasot_botoi.jpg" alt="Món 1" style="width:60px; border-radius:8px; margin-top:10px;">
+			<h3>Gà sốt bơ tỏi</h3>
+			<p>Món gà mềm, thơm bơ tỏi, dễ làm trong 20 phút.</p>
+			<button class="recipe-btn" onclick="toggleDetail('ct1')">Xem công thức</button>
+
+			<div id="ct1" class="recipe-detail">
+				<h4>Công thức Gà sốt bơ tỏi</h4>
+				<ul>
+					<li>500g thịt gà</li>
+					<li>2 muỗng bơ</li>
+					<li>4 tép tỏi băm</li>
+					<li>Nước mắm, đường, tiêu</li>
+				</ul>
+				<p>Xào tỏi với bơ → cho gà vào → nêm gia vị → rim 10 phút.</p>
+			</div>
+		</div>
+
+		<div class="recipe-card">
+			<img src="pic/boluclac.jpg" alt="Món 2" style="width:60px; border-radius:8px; margin-top:10px;">
+			<h3>Bò lúc lắc</h3>
+			<p>Béo mịn, ngọt nhẹ, phù hợp làm món tráng miệng.</p>
+			<button class="recipe-btn" onclick="toggleDetail('ct3')">Xem công thức</button>
+
+    <div id="ct3" class="recipe-detail">
+        <h4>Công thức Bò lúc lắc</h4>
+        <ul>
+            <li>300g thịt bò (thăn bò hoặc phi lê)</li>
+            <li>1 củ hành tây</li>
+            <li>1 quả ớt chuông</li>
+            <li>1 muỗng dầu hào</li>
+            <li>1 muỗng nước tương</li>
+            <li>1 muỗng đường</li>
+            <li>1 muỗng tỏi băm</li>
+            <li>Tiêu + dầu ăn</li>
+        </ul>
+
+        <p><b>Cách làm:</b></p>
+        <p>
+            Cắt bò vuông → ướp tỏi, dầu hào, nước tương, tiêu 15 phút.  
+            Phi tỏi → cho bò vào xào lửa lớn 1 phút cho săn → bỏ ra.  
+            Xào hành tây + ớt chuông → cho bò vào lại → nêm lại cho vừa → tắt bếp.  
+        </p>
+    </div>
+		</div>
+
+		<div class="recipe-card">
+			<img src="pic/cahoi.jfif" alt="Món 3" style="width:60px; border-radius:8px; margin-top:10px;">
+			<h3>Cá hồi nướng bơ tỏi</h3>
+			<p>Đậm đà, nhiều hải sản tươi, làm nhanh cho bữa tối.</p>
+			<button class="recipe-btn" onclick="toggleDetail('ct4')">Xem công thức</button>
+
+    <div id="ct4" class="recipe-detail">
+        <h4>Công thức Cá hồi nướng bơ tỏi</h4>
+        <ul>
+            <li>2 miếng cá hồi (150–200g mỗi miếng)</li>
+            <li>2 muỗng bơ tan chảy</li>
+            <li>3–4 tép tỏi băm</li>
+            <li>1 muỗng nước cốt chanh</li>
+            <li>Muối, tiêu</li>
+            <li>Rau thơm (tùy thích)</li>
+        </ul>
+
+        <p><b>Cách làm:</b></p>
+        <p>
+            Trộn bơ + tỏi băm + chanh + muối + tiêu.  
+            Phết hỗn hợp lên cá hồi.  
+            Làm nóng lò 180°C → nướng 12–15 phút tùy độ dày.  
+            Nếu không có lò: áp chảo 5–7 phút mỗi bên.  
+        </p>
+    </div>
+		</div>
+
+</div>
+
+
+        </main>
+
+        <!-- Cột phải -->
+        <aside class="right">
+            <div class="ad-box">
+			<h3 class="bold-navy">HNA Coffee</h3>
+			<p class="blue-text">Phêla</p>
+			<img src="pic/phela.jfif" alt="Bookstore" style="width:100%; border-radius:8px; margin-top:10px;">
+			<img src="pic/menu.jfif" alt="Bookstore" style="width:100%; border-radius:8px; margin-top:10px;">
+			<img src="pic/menu1.jpg" alt="Bookstore" style="width:100%; border-radius:8px; margin-top:10px;">			
+			</div>
+			
+        </aside>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+/* Reset nhẹ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fafafa;
+}
+
+/* Khung tổng 100% ngang */
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Cột trái & phải - 15% */
+.left, .right {
+    width: 15%;
+    background: #eee;
+    padding: 10px;
+}
+
+.ad-box {
+    background: #ccc;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Cột giữa - 70% */
+.center {
+    width: 70%;
+    padding: 20px;
+}
+
+/* Logo */
+.logo {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* MENU */
+.menu {
+    margin-top: 15px;
+    background: #ff6600;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.content {
+    margin-top: 20px;
+}
+
+.blue-text {
+    color: #2C5F9E;
+}
+.bold-navy {
+    font-weight: 700;      /* đậm */
+    color: #2C5F9E;        /* xanh navy đẹp */
+}
